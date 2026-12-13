@@ -45,4 +45,5 @@ for (const post of posts) {
 
 mkdirSync(outDir, { recursive: true });
 copyFileSync(source, join(outDir, "POSTS.json"));
+console.log(`validated ${posts.length} post(s)`);
 for (const post of posts) console.log(post);
